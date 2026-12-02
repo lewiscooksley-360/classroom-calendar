@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:53:04.689Z",
+  "updatedAt": "2026-12-02T10:09:11.155Z",
   "sample": false,
   "events": [
     {
@@ -112,7 +112,7 @@
         "Charlotte Jans"
       ],
       "capacity": null,
-      "registered": 1,
+      "registered": null,
       "link": "https://trial-template-617.360learning.com/paths/6af32d8621f58f5c142eff74/home?sessionId=6af32dc5a021458a57d60008"
     },
     {
