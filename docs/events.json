@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:09:11.155Z",
+  "updatedAt": "2026-12-03T12:36:30.235Z",
   "sample": false,
   "events": [
     {
@@ -127,7 +127,7 @@
       "location": "Virtual",
       "trainers": [],
       "capacity": null,
-      "registered": 0,
+      "registered": null,
       "link": "https://trial-template-617.360learning.com/paths/6afe09b32f05231298c311cb/home?sessionId=6afe09ea9e1da0fc8fcc5279"
     },
     {
