@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:36:30.235Z",
+  "updatedAt": "2026-12-04T08:10:32.849Z",
   "sample": false,
   "events": [
     {
@@ -144,7 +144,7 @@
         "Coline Moulin"
       ],
       "capacity": 10,
-      "registered": 10,
+      "registered": null,
       "link": "https://trial-template-617.360learning.com/paths/677ffb2ea3382395b90b75fc/home?sessionId=69529dbce2cd1cd78a73cf40"
     },
     {
