@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:37:26.457Z",
+  "updatedAt": "2026-12-18T15:21:12.363Z",
   "sample": false,
   "events": [
     {
@@ -352,6 +352,29 @@
     },
     "slotSamples": [
       {
+        "_id": "68e3c8eac642388de81bc632",
+        "classroomId": "6784fb8c1732e7e43b359755",
+        "context": {
+          "_id": "6784fb39d4a7b480fa9c1d5b",
+          "type": "path"
+        },
+        "createdAt": "2025-10-06T13:49:30.552Z",
+        "modifiedAt": "2026-11-19T14:05:52.607Z",
+        "name": "Company Culture Webinar #1",
+        "startDate": "2025-08-07T14:00:00.000Z",
+        "endDate": "2025-08-07T15:00:00.000Z",
+        "location": "[hidden]",
+        "reportedDuration": 1,
+        "selfRegistration": {
+          "enabled": true,
+          "cutoffDate": "2025-08-07T14:00:00.000Z"
+        },
+        "virtual": true,
+        "mediaIds": [],
+        "trainerIds": [],
+        "timezone": "Europe/London"
+      },
+      {
         "_id": "684062ac82da2c23a44863ac",
         "classroomId": "678514ce9deb2944c1bc17d1",
         "context": {
@@ -374,29 +397,6 @@
         "trainerIds": [
           "6724b3d5a35a9241c22fea4b"
         ],
-        "timezone": "Europe/London"
-      },
-      {
-        "_id": "68e3cb152355823a4fff5c25",
-        "classroomId": "67851867fc099e3c74a5cd7f",
-        "context": {
-          "_id": "67851ba37d5502a3908a879b",
-          "type": "path"
-        },
-        "createdAt": "2025-10-06T13:58:45.757Z",
-        "modifiedAt": "2025-10-06T13:58:45.757Z",
-        "name": "Objection Handling #1",
-        "startDate": "2025-07-09T14:00:00.000Z",
-        "endDate": "2025-07-09T15:00:00.000Z",
-        "location": "[hidden]",
-        "reportedDuration": 1,
-        "selfRegistration": {
-          "enabled": true,
-          "cutoffDate": "2025-07-09T14:00:00.000Z"
-        },
-        "virtual": true,
-        "mediaIds": [],
-        "trainerIds": [],
         "timezone": "Europe/London"
       }
     ],
