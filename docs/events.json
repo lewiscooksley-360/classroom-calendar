@@ -1,22 +1,7 @@
 {
-  "updatedAt": "2026-12-19T14:27:38.391Z",
+  "updatedAt": "2026-12-19T18:42:02.146Z",
   "sample": false,
   "events": [
-    {
-      "id": "6afda93fcae4d821c04b4c24",
-      "title": "time management #1",
-      "classroom": "time management",
-      "start": "2026-11-19T14:00:00.000Z",
-      "end": "2026-11-19T15:00:00.000Z",
-      "timezone": "Europe/Brussels",
-      "durationHours": 1,
-      "virtual": false,
-      "location": "hq",
-      "trainers": [],
-      "capacity": null,
-      "registered": null,
-      "link": "https://trial-template-617.360learning.com/paths/6afda8e402f35a98349698d3/home?sessionId=6afda91d608330af4bb49eb2"
-    },
     {
       "id": "684066fcc1e63b3d39d5be57",
       "title": "Instructional Design Meets Technology: Best Practices in LMS Course Creation #1",
