@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:46:52.738Z",
+  "updatedAt": "2026-12-24T14:38:55.602Z",
   "sample": false,
   "events": [
     {
@@ -147,7 +147,7 @@
         "Justine Guillaume"
       ],
       "capacity": null,
-      "registered": 0,
+      "registered": null,
       "link": "https://trial-template-617.360learning.com/paths/684067c70f6bf278a1d4cee7/home?sessionId=68406800f890f5f534aeadd0"
     },
     {
